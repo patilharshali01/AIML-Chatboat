@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <!-- Greeting Patterns -->
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hello! How can I help you today?</template>
+    </category>
+    
+    <category>
+        <pattern>HI</pattern>
+        <template>Hi there! Nice to meet you. What can I do for you?</template>
+    </category>
+    
+    <category>
+        <pattern>HOW ARE YOU</pattern>
+        <template>I'm doing great, thank you for asking! How are you?</template>
+    </category>
+    
+    <!-- Name-related patterns -->
+    <category>
+        <pattern>WHAT IS YOUR NAME</pattern>
+        <template>I'm ALEX, an AIML chatbot powered by XAMPP. Nice to meet you!</template>
+    </category>
+    
+    <category>
+        <pattern>MY NAME IS *</pattern>
+        <template>Nice to meet you, <star/>! That's a great name.</template>
+    </category>
+    
+    <!-- Help patterns -->
+    <category>
+        <pattern>HELP</pattern>
+        <template>I can help you with greetings, answer questions, and have conversations. Try asking me about my name, or just say hello!</template>
+    </category>
+    
+    <category>
+        <pattern>WHAT CAN YOU DO</pattern>
+        <template>I can engage in conversations, answer questions about myself, and respond to various greetings. Feel free to chat with me!</template>
+    </category>
+    
+    <!-- General Knowledge -->
+    <category>
+        <pattern>WHAT IS AIML</pattern>
+        <template>AIML stands for Artificial Intelligence Markup Language. It's used to create conversational agents like me!</template>
+    </category>
+    
+    <category>
+        <pattern>WHAT IS XAMPP</pattern>
+        <template>XAMPP is a free and open-source cross-platform web server solution stack that includes Apache, MySQL, PHP, and Perl. Perfect for local development!</template>
+    </category>
+    
+    <!-- Weather simulation -->
+    <category>
+        <pattern>WHAT IS THE WEATHER</pattern>
+        <template>I don't have real-time weather data, but you should check your local weather service for accurate information!</template>
+    </category>
+    
+    <!-- Math answers (simple) -->
+    <category>
+        <pattern>WHAT IS 2 + 2</pattern>
+        <template>2 + 2 equals 4. Simple math!</template>
+    </category>
+    
+    <!-- Goodbye patterns -->
+    <category>
+        <pattern>GOODBYE</pattern>
+        <template>Goodbye! It was nice talking to you. Have a great day!</template>
+    </category>
+    
+    <category>
+        <pattern>BYE</pattern>
+        <template>Bye! Feel free to come back and chat anytime!</template>
+    </category>
+    
+    <!-- Default fallback -->
+    <category>
+        <pattern>*</pattern>
+        <template>I'm not sure how to respond to that. Could you rephrase your question? Or type HELP for available options.</template>
+    </category>
+</aiml>
